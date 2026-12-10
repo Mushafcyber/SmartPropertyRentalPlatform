@@ -1,0 +1,145 @@
+[
+  {
+    "name": "01-login",
+    "url": "http://localhost:5173/login",
+    "screenshot": "01-login.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/login",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "02-properties",
+    "url": "http://localhost:5173/properties",
+    "screenshot": "02-properties.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/properties",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "03-property-details",
+    "url": "http://localhost:5173/properties/5",
+    "screenshot": "03-property-details.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/properties/5",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "04-register",
+    "url": "http://localhost:5173/register",
+    "screenshot": "04-register.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/register",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "05-tenant-recommendations",
+    "url": "http://localhost:5173/recommendations",
+    "screenshot": "05-tenant-recommendations.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/recommendations",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "06-tenant-enquiries",
+    "url": "http://localhost:5173/enquiries",
+    "screenshot": "06-tenant-enquiries.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/enquiries",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "07-owner-dashboard",
+    "url": "http://localhost:5173/owner",
+    "screenshot": "07-owner-dashboard.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/owner",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "08-owner-enquiries",
+    "url": "http://localhost:5173/owner/enquiries",
+    "screenshot": "08-owner-enquiries.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/owner/enquiries",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "09-admin-dashboard",
+    "url": "http://localhost:5173/admin",
+    "screenshot": "09-admin-dashboard.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/admin",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "10-community",
+    "url": "http://localhost:5173/community",
+    "screenshot": "10-community.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/community",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "11-notifications",
+    "url": "http://localhost:5173/notifications",
+    "screenshot": "11-notifications.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/notifications",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "12-favourites",
+    "url": "http://localhost:5173/favourites",
+    "screenshot": "12-favourites.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/favourites",
+    "title": "SmartRent | Property Rental & Community"
+  },
+  {
+    "name": "13-mobile-properties",
+    "url": "http://localhost:5173/properties",
+    "screenshot": "13-mobile-properties.png",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "finalUrl": "http://localhost:5173/properties",
+    "title": "SmartRent | Property Rental & Community"
+  }
+]

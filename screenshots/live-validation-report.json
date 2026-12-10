@@ -1,0 +1,14 @@
+{
+  "registerAnonymousError": "Enter your real name. Placeholder names like \"Anonymous\" are not allowed.",
+  "registerNameCleared": "",
+  "registerEmailError": "Enter a valid email address.",
+  "registerPasswordError": "Password must be at least 6 characters long.",
+  "registerConfirmError": "Passwords do not match.",
+  "registerConfirmCleared": "",
+  "registerConsole": [],
+  "loginEmailError": "Enter a valid email address.",
+  "loginPasswordError": "Password must be at least 6 characters long.",
+  "loginEmailCleared": "",
+  "loginPasswordCleared": "",
+  "loginConsole": []
+}
