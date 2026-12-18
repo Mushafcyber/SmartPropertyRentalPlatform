@@ -8,6 +8,18 @@ export default function PropertyCard({ property, extra, showCompare = true }) {
   const [inCompare, setInCompare] = useState(() => getCompareIds().includes(property.id));
   const [compareMessage, setCompareMessage] = useState('');
   const cover = property.images?.[0]?.url;
+  const propertyImages = {
+  '2 marla house': '/images/2-marla.jpeg',
+  'Penthouse Apartment in Clifton': '/images/penthouse.jpeg',
+  'Cozy Room in Satellite Town': '/images/cozy-room.jpeg',
+  '3-Bed House in DHA Phase 2': '/images/dha-house.jpeg',
+  'Modern 1-Bed Apartment in Gulberg': '/images/gulberg-apartment.jpeg',
+  'Ground Floor Shop in Blue Area': '/images/blue-area-shop.jpeg',
+};
+
+const imageSrc = cover
+  ? assetUrl(cover)
+  : propertyImages[property.title];
 
   const handleCompare = () => {
     const result = toggleCompare(property.id);
@@ -18,14 +30,18 @@ export default function PropertyCard({ property, extra, showCompare = true }) {
   return (
     <article className="card property-card h-100">
       <div className="property-cover">
-        {cover ? (
-          <img src={assetUrl(cover)} alt={property.title} loading="lazy" />
-        ) : (
-          <div className="property-cover-placeholder">
-            <i className="bi bi-buildings" />
-            <span>Photos coming soon</span>
-          </div>
-        )}
+        {imageSrc ? (
+  <img
+    src={imageSrc}
+    alt={cover ? property.title : 'Sample property photo'}
+    loading="lazy"
+  />
+) : (
+  <div className="property-cover-placeholder">
+    <i className="bi bi-buildings" />
+    <span>Photos coming soon</span>
+  </div>
+)}
         <StatusBadge status={property.status} className="position-absolute top-0 start-0 m-3" />
         {showCompare && (
           <button

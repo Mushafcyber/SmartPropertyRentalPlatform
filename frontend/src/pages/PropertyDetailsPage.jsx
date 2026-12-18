@@ -73,6 +73,16 @@ export default function PropertyDetailsPage() {
   }
 
   const images = property.images || [];
+  const propertyImages = {
+  '2 marla house': '/images/2-marla.jpeg',
+  'Penthouse Apartment in Clifton': '/images/penthouse.jpeg',
+  'Cozy Room in Satellite Town': '/images/cozy-room.jpeg',
+  '3-Bed House in DHA Phase 2': '/images/dha-house.jpeg',
+  'Modern 1-Bed Apartment in Gulberg': '/images/gulberg-apartment.jpeg',
+  'Ground Floor Shop in Blue Area': '/images/blue-area-shop.jpeg',
+};
+
+const fallbackImage = propertyImages[property.title];
   const isFavourite = favourites.some((item) => item.propertyId === property.id);
   const isOwnProperty = user?.role === 'owner' && user.id === property.ownerId;
 
@@ -186,17 +196,21 @@ export default function PropertyDetailsPage() {
         <div className="col-lg-7">
           <div className="card overflow-hidden detail-gallery">
             <div className="detail-main-image">
-              {images.length > 0 ? (
-                <img
-                  src={assetUrl(images[Math.min(activeImage, images.length - 1)]?.url)}
-                  alt={property.title}
-                />
-              ) : (
-                <div className="detail-placeholder">
-                  <i className="bi bi-buildings" />
-                  <span>No photos uploaded yet</span>
-                </div>
-              )}
+              {images.length > 0 || fallbackImage ? (
+  <img
+    src={
+      images.length > 0
+        ? assetUrl(images[Math.min(activeImage, images.length - 1)]?.url)
+        : fallbackImage
+    }
+    alt={images.length > 0 ? property.title : 'Sample property photo'}
+  />
+) : (
+  <div className="detail-placeholder">
+    <i className="bi bi-buildings" />
+    <span>No photos uploaded yet</span>
+  </div>
+)}
               <StatusBadge
                 status={property.status}
                 className="position-absolute top-0 start-0 m-3"
