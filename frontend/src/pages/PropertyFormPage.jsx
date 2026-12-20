@@ -164,8 +164,15 @@ export default function PropertyFormPage() {
     files.forEach((file) => formData.append('images', file));
     setUploading(true);
     try {
-      const { data } = await api.post(`/properties/${property.id}/images`, formData);
-      setProperty(data);
+    const { data } = await api.post(
+  `/properties/${property.id}/images`,
+  formData,
+  {
+    headers: {
+      'Content-Type': 'multipart/form-data'
+    }
+  }
+);
       fileInputRef.current.value = '';
       setSuccess('Photos uploaded successfully.');
     } catch (err) {
@@ -451,6 +458,12 @@ export default function PropertyFormPage() {
                     </button>
                   </div>
                 </form>
+                {success === 'Photos uploaded successfully.' && (
+  <div className="alert alert-success mt-3 mb-0" role="status">
+    <i className="bi bi-check-circle-fill me-2" />
+    Images uploaded successfully!
+  </div>
+)}
               </div>
             </div>
           )}
