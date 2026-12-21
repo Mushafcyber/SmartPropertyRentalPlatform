@@ -173,6 +173,7 @@ export default function PropertyFormPage() {
     }
   }
 );
+setProperty(data);
       fileInputRef.current.value = '';
       setSuccess('Photos uploaded successfully.');
     } catch (err) {
